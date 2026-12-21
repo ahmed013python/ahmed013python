@@ -32,16 +32,19 @@ https://www.simplilearn.com/free-github-course-skillup?tag=github%20basics
 
 # python official website 
 <img width="100" height="100" alt="pythonOrg" src="https://github.com/user-attachments/assets/693383e2-ff71-4a3e-b1d3-6d3b2c3ee9e6" />
+<br>
 https://python.org
 
 # pythoncompiler.io
 <img width="53" height="53" alt="pythonIO" src="https://github.com/user-attachments/assets/8431fae5-8eb7-46f7-b689-64136b1abd02" />
+<br>
 https://pythoncompiler.io
 
 # -------------------------------------------------------------------------------------------
 
 # haven't created your gitub account , why are you waiting
 <img width="100" height="100" alt="github" src="https://github.com/user-attachments/assets/2cdf75f1-3c0c-40c8-b456-39f62d002fbc" />
+<br>
 go to https://github.com now !
 
 # -------------------------------------------------------------------------------------------
