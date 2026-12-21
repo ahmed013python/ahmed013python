@@ -60,6 +60,12 @@ https://github.com/ahmed013python/PySecurity-Simple-System
 
 https://github.com/ahmed013python/PyCart-simple-system
 
+# thinker calculator
+
+<img width="100" height="100" alt="icons8-calculator-100" src="https://github.com/user-attachments/assets/9d820362-cf1f-4d88-a44a-8086018de5a0" />
+
+https://github.com/ahmed013python/Thinker-Calculator
+
 # -------------------------------------------------------------------------------------------
 
 # my website 
