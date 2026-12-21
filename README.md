@@ -18,6 +18,14 @@ https://pythoncompiler.io/python-certification/python-basics/
 # pythoncompiler.io python general programming exam is the best way to test yourself in python generally , take your test now if you finished the basics
 https://pythoncompiler.io/python-certification/python-programming/
 
+# 3 - GitHub Basics Certificate 
+
+<img width="1270" height="893" alt="github-basics-certificate" src="https://github.com/user-attachments/assets/5d59aa70-4219-43db-84e6-18dd18b8161a" />
+
+# simplilearn GitHub basics course is the best way to start learning how Git and GitHub works , enroll now !
+https://www.simplilearn.com/free-github-course-skillup?tag=github%20basics
+
+
 # --------------------------------------------------------------------------------------------
 
 # links I recommend
