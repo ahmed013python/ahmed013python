@@ -25,20 +25,50 @@ https://pythoncompiler.io/python-certification/python-programming/
 # simplilearn GitHub basics course is the best way to start learning how Git and GitHub works , enroll now !
 https://www.simplilearn.com/free-github-course-skillup?tag=github%20basics
 
+# - 4 - Data structures and algorithms certificate 
+
+<img width="1122" height="783" alt="data-certificate" src="https://github.com/user-attachments/assets/87ea0640-b7a0-4bd0-87cb-561089e9ac3d" />
+
+# simplilearn Data Structures & algorithms course is a great first-start , you can move for more advanced courses , but I recommend this for absolute beginners    
 
 # --------------------------------------------------------------------------------------------
 
 # links I recommend
 
-# python official website 
-<img width="100" height="100" alt="pythonOrg" src="https://github.com/user-attachments/assets/693383e2-ff71-4a3e-b1d3-6d3b2c3ee9e6" />
+## python official website 
+<img width="1918" height="971" alt="Screenshot 2026-12-27 100351" src="https://github.com/user-attachments/assets/0ccf756b-e091-4aa0-924e-a54b6b0ffdcf" />
 <br>
 https://python.org
 
-# pythoncompiler.io
-<img width="53" height="53" alt="pythonIO" src="https://github.com/user-attachments/assets/8431fae5-8eb7-46f7-b689-64136b1abd02" />
+# important for python docs and to join the community 
+
+## pythoncompiler.io
+<img width="1918" height="971" alt="Screenshot 2026-12-27 100336" src="https://github.com/user-attachments/assets/7c1724e5-0376-4f2e-ae0b-8e246abc530b" />
 <br>
 https://pythoncompiler.io
+
+# Run , test , and certify your python skills right in the browser.
+
+## codextron.dev
+<img width="1917" height="966" alt="Screenshot 2026-12-27 100416" src="https://github.com/user-attachments/assets/a1c5431f-c5d4-4295-ac7b-d2c9bbf55071" />
+<br>
+https://codextron.dev
+
+# Real Code , no copy-paste . 
+
+## codextron YouTube channel
+<img width="1907" height="911" alt="Screenshot 2026-12-27 100315" src="https://github.com/user-attachments/assets/7c939300-0f68-4eea-bcc3-69402e8a2282" />
+<br>
+https://www.youtube.com/@codextron
+
+# python and several coding projects , the best projects resource I recommend
+
+## darkcode 
+<img width="1915" height="982" alt="Screenshot 2026-12-27 100440" src="https://github.com/user-attachments/assets/20c3006e-903f-4392-bab0-1d54e1012160" />
+<br>
+https://darkcodeit.com
+
+# 2nd best projects resource , in addition to 100+ free programming PDF's !
 
 # -------------------------------------------------------------------------------------------
 
@@ -49,7 +79,7 @@ go to https://github.com now !
 
 # -------------------------------------------------------------------------------------------
 
-# my repo's
+## my projects
 
 # PySecurity Simple System
 
@@ -69,14 +99,49 @@ https://github.com/ahmed013python/PyCart-simple-system
 
 https://github.com/ahmed013python/Thinker-Calculator
 
+# snake game 
+
+<img width="61" height="67" alt="Screenshot 2026-12-27 101153" src="https://github.com/user-attachments/assets/f626ed78-bc9c-4a0f-8397-7778818c7131" />
+
+https://github.com/ahmed013python/Ahmed-Snake-Game
+
+# Python Penalty Shootout
+
+<img width="100" height="100" alt="icons8-football-100" src="https://github.com/user-attachments/assets/10d01a83-7b70-4853-9249-dc3fcff6294a" />
+
+https://github.com/ahmed013python/Python-Penalty-shootout
+
+# Egypt Flag
+
+<img width="100" height="100" alt="icons8-egypt-100" src="https://github.com/user-attachments/assets/c84af04d-d7c5-4030-bf50-849c7ea1da71" />
+
+https://github.com/ahmed013python/EgyptFlag
+
+# Helix Voice Assistant
+
+<img width="100" height="100" alt="helix" src="https://github.com/user-attachments/assets/b3e6713a-54b6-41fa-8ac3-fe52b0cca363" />
+
+https://github.com/ahmed013python/Helix-Voice-Assistant
+
 # -------------------------------------------------------------------------------------------
 
 # my website 
-
-<img width="1402" height="1122" alt="python ahmed" src="https://github.com/user-attachments/assets/8d8942f3-4ebe-4d11-ab06-55b301ac4fe3" />
+<img width="1902" height="915" alt="Screenshot 2026-12-27 101710" src="https://github.com/user-attachments/assets/e8e3399a-e142-42f6-87a4-ed58405ea168" />
 
 https://ahmed013python.github.io/Website-/
 
+# my slack account 
+<img width="47" height="41" alt="Screenshot 2026-12-27 101918" src="https://github.com/user-attachments/assets/bd1b1ffe-6f7c-4515-9917-6343fc32fdd0" />
+
+https://slack.com
+
+
+# HackClub
+
+<img width="1918" height="960" alt="Screenshot 2026-12-27 102147" src="https://github.com/user-attachments/assets/745d6840-a814-4c27-ac49-fc3a82a61a96" />
+https://hackclub.com
+
+## the best and safest programming community , and it's designed for teens who are between 13 to 18
 # -------------------------------------------------------------------------------------------
 
 
