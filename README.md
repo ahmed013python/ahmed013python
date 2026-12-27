@@ -72,7 +72,7 @@ https://darkcodeit.com
 
 # -------------------------------------------------------------------------------------------
 
-# haven't created your gitub account , why are you waiting
+# haven't created your github account , why are you waiting
 <img width="100" height="100" alt="github" src="https://github.com/user-attachments/assets/2cdf75f1-3c0c-40c8-b456-39f62d002fbc" />
 <br>
 go to https://github.com now !
