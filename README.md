@@ -128,6 +128,13 @@ https://github.com/ahmed013python/Helix-Voice-Assistant
 <img width="667" height="632" alt="Screenshot 2026-12-28 101107" src="https://github.com/user-attachments/assets/8bf59e68-59b7-47ae-b525-d20da6147231" />
 
 https://github.com/ahmed013python/DevRest
+
+# PyFiles file explorer
+
+<img width="100" height="100" alt="icons8-file-explorer-new-100" src="https://github.com/user-attachments/assets/3cfdca1d-798d-4a85-8b25-57eaa8dc3f2f" />
+
+https://github.com/ahmed013python/PyFiles
+
 # -------------------------------------------------------------------------------------------
 
 # my website 
