@@ -135,6 +135,12 @@ https://github.com/ahmed013python/DevRest
 
 https://github.com/ahmed013python/PyFiles
 
+# PyBrowser 
+
+<img width="96" height="96" alt="pybrowser" src="https://github.com/user-attachments/assets/574888e0-4fcd-45df-8e2d-39a76523d5f3" />
+
+https://github.com/ahmed013python/PyBrowser
+
 # -------------------------------------------------------------------------------------------
 
 # my website 
