@@ -125,7 +125,7 @@ https://github.com/ahmed013python/Helix-Voice-Assistant
 
 # DevRest
 
-<img width="667" height="632" alt="Screenshot 2026-12-28 101107" src="https://github.com/user-attachments/assets/8bf59e68-59b7-47ae-b525-d20da6147231" />
+<img width="96" height="96" alt="Screenshot 2026-12-28 101107" src="https://github.com/user-attachments/assets/8bf59e68-59b7-47ae-b525-d20da6147231" />
 
 https://github.com/ahmed013python/DevRest
 
